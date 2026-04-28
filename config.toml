@@ -1,0 +1,43 @@
+[server]
+maxUploadSize = 200
+enableXsrfProtection = false
+
+
+[theme]
+ 
+# ── Light Mode (default) ──────────────────────────────────────────
+# primaryColor    → Claude's Crail orange (#C15F3C) — buttons, sliders, active states
+# backgroundColor → Pampas cream (#F4F3EE) — main page background
+# secondaryBackgroundColor → White (#FFFFFF) — sidebar, input fields, cards
+# textColor       → warm near-black derived from Claude's dark UI
+ 
+ primaryColor            = "#C15F3C"
+ backgroundColor         = "#F4F3EE"
+ secondaryBackgroundColor = "#FFFFFF"
+ textColor               = "#1C1917"
+ 
+ font = "sans serif"
+ 
+ 
+# ── How to switch to Dark Mode ────────────────────────────────────
+# Streamlit only supports ONE theme in config.toml at a time.
+# To use dark mode, comment out the Light block above and
+# uncomment the Dark block below, then restart the app.
+#
+# Or expose a theme toggle in your app using:
+#   st.set_page_config() doesn't support runtime theme switching,
+#   but you can add ?theme=dark via query params workaround,
+#   or just ship two configs and let users toggle via Settings (⋮ menu).
+ 
+# ── Dark Mode ─────────────────────────────────────────────────────
+# primaryColor             → same Crail orange — pops on dark bg
+# backgroundColor          → Claude's actual dark UI charcoal (#1C1917)
+# secondaryBackgroundColor → slightly lifted surface (#292524) — sidebar/cards
+# textColor                → warm off-white (#F4F3EE = Pampas, works perfectly here)
+ 
+# primaryColor            = "#C15F3C"
+# backgroundColor         = "#1C1917"
+# secondaryBackgroundColor = "#292524"
+# textColor               = "#F4F3EE"
+ 
+# font = "sans serif"

@@ -1,0 +1,35 @@
+# Core LLM & LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+langchain-huggingface
+langgraph
+
+# Embeddings
+sentence-transformers
+
+# Vector Store
+faiss-cpu
+
+# PDF Loader
+pypdf
+
+# Web Search
+duckduckgo-search
+
+# HTTP Requests
+requests
+
+# Frontend
+streamlit
+
+# Environment Variables
+python-dotenv
+
+# LangSmith (tracing)
+langsmith
+
+# Stock Data
+# Alpha Vantage is accessed via requests — no extra package needed
